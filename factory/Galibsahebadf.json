@@ -1,0 +1,16 @@
+{
+	"name": "Galibsahebadf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "6bc95629-10f3-4752-b918-58ef4b6b61b7",
+		"tenantId": "060d214b-f968-4541-ac03-9d1378f9d09c"
+	}
+}

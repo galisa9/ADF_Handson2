@@ -1,0 +1,6 @@
+{
+	"name": "Galib-Selfhost",
+	"properties": {
+		"type": "SelfHosted"
+	}
+}
